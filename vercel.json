@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [{ "source": "/mcp", "destination": "/api/mcp" }],
+  "redirects": [{ "source": "/resume", "destination": "/Guna_Sai_Sampath_Resume.pdf", "permanent": false }]
+}
